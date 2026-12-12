@@ -19,7 +19,7 @@ Progress
 - Problem Set 3
 - Problem Set 4
 - Problem Set 5
-- 
+- Problem Set 6
 Purpose
 
 To improve my Python programming skills and problem-solving abilities through practical exercises and projects.
