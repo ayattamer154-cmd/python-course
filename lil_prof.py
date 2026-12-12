@@ -1,67 +1,3 @@
-"""""
-import random
-op = ['+' , '*']  
-lev = input ("enter exam level (easy-average-hard) : ").lower().strip()
-if lev == "easy" :
-    i = 0 
-    while i<10 : 
-        ope = random.choice(op)
-        num1 = random.randint (0 , 9)
-        num2 = random.randint (0 , 9) 
-        if ope =="+" : 
-            result = num1 + num2
-        else : result = num2 * num1    
-        k = 0
-        while k<3 :  
-            ans = int (input(f"enter your answer to :  {num1} {ope} {num2} " ))
-            if ans == result : 
-                print ("correct!")
-                break
-            else :
-                print("try again  !")
-            k = k+1    
-        i=i+1
-elif lev == "average"  :
-    i = 0 
-    while i<10 : 
-        ope = random.choice(op)
-        num1 = random.randint (0 , 100)
-        num2 = random.randint (0 , 100) 
-        if ope =="+" : 
-                    result = num1 + num2
-        else : result = num2 * num1 
-        k = 0
-        while k<3 : 
-            ans = int (input(f"enter your answer to :  {num1} {ope} {num2} " ))
-            if ans == result : 
-                print ("correct!")
-                break
-            else :
-                print("try again  !")
-            k = k+1    
-        i=i+1     
-elif lev == "hard"  : 
-    i = 0 
-    while i<10 : 
-        ope = random.choice(op)
-        num1 = random.randint (0 , 1000)
-        num2 = random.randint (0 , 1000)
-        if ope =="+" : 
-                    result = num1 + num2
-        else : result = num2 * num1 
-        k = 0
-        while k<3 : 
-            ans = int (input(f"enter your answer to :  {num1} {ope} {num2} " ))
-            if ans == result : 
-                print ("correct!") 
-                break
-            else :
-                print("try again  !")
-            k = k+1    
-        i=i+1     
-else:
-    print("not valid!")          
-"""
 import random
 
 ops = {
@@ -104,7 +40,7 @@ if lev in levels:
                 score = score + 1
                 break
             else:
-                print("try again  !")
+                print("try again !")
             k = k + 1
 
         i = i + 1

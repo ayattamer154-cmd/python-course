@@ -10,9 +10,9 @@ def is_valid(p) :
         for char in p : 
             if char.isdigit(): 
                 index = p.index(char) 
-                if p[index: ].isdigit() and char != 0 : 
+                if p[index: ].isdigit() and char != "0" : 
                     return True 
                 else : return False  
     return True 
-
-main()
+if __name__ == "__main__" :
+    main()

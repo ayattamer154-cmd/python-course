@@ -1,9 +1,17 @@
-text = input ("enter text : " ).strip() 
-i = 0 
-print ("new text: " , end="")
-while i<(len(text)) : 
-    char = text[i] 
-    if char not in "aeiouAEIOU" : 
-        print ( char , end="") 
-    i +=1
-print()        
+def shorten(word):
+    result = ""
+    i = 0
+    while i < len(word):
+        char = word[i]
+
+        if char not in "aeiouAEIOU":
+            result += char
+        i += 1
+    return result
+def main():
+    text = input("Enter text: ").strip()
+    print(shorten(text))
+
+
+if __name__ == "__main__":
+    main()
